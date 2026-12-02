@@ -22,7 +22,6 @@ const MEMBERS = [
   { name: "Anushka Khand", role: "Tail Twister", photo: "/team/anushka-khand.jpg" },
   
   { name: "Jenish Maharjan", role: "IT Head", photo: "/team/jenish-maharjan.jpg" },
-  { name: "Dilshan Mansuri", role: "Business Head", photo: "/team/dilshan-mansuri.jpg", linkedin: "https://www.linkedin.com/in/dilshan-mansuri-429a0327b/" },
   { name: "Prerana Poudel", role: "Health Head", photo: "/team/prerana-poudel-v2.jpg" },
   { name: "Rasmita KC", role: "Health Advisor", photo: "/team/rasmita-kc.jpg", linkedin: "https://www.linkedin.com/in/rasmita-k-c-26623b3b9/" },
   { name: "Priyanka Bajracharya", role: "Finance Advisor", photo: "/team/priyanka-bajracharya.jpg" },
